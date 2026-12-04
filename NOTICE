@@ -1,0 +1,7 @@
+FlashABMIL
+Copyright 2026 Marek Oerlemans
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+src/flashabmil/reference.py mirrors the ABMILEncoder of ahcore (https://github.com/NKI-AI/ahcore),
+Copyright NKI-AI, licensed under the Apache License, Version 2.0. FlashABMILEncoder keeps its
+parameter names and state_dict layout so ahcore checkpoints load unchanged.
